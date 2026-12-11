@@ -1,1 +1,1 @@
-Im Ressort Sanität & Sicherheit sind aktuell alle Aufgaben besetzt. Interessiert dich etwas besonders? Melde dich bei Smok (smok@kala-so.ch) um zu fragen, ob du noch unterstützen kannst.
+Im Ressort Sanität & Sicherheit sind aktuell alle Aufgaben besetzt. Interessiert dich etwas besonders? Melde dich bei Smok <span class="obfuscated-email" data-user="smok"></span> um zu fragen, ob du noch unterstützen kannst.
